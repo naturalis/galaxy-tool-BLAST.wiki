@@ -9,4 +9,19 @@ sudo chmod 777 ncbi-blast-2.6.0+/bin/*
 sudo ln -s /home/galaxy/Tools/ncbi-blast-2.6.0+/bin/blastn /usr/local/bin/blastn2.6.0
 sudo ln -s /home/galaxy/Tools/ncbi-blast-2.6.0+/bin/makeblastdb /usr/local/bin/makeblastdb2.6.0
 ```
+## Adding to Naturalis galaxy
+```
+cd /home/galaxy/Tools
+sudo git clone https://github.com/naturalis/galaxy-tool-BLAST
+sudo chmod 777 galaxy-tool-BLAST/*
+sudo ln -s /home/galaxy/Tools/galaxy-tool-BLAST/blastn_wrapper.py /usr/local/bin/blastn_wrapper.py
+sudo ln -s /home/galaxy/Tools/galaxy-tool-BLAST/blastn_add_taxonomy.py /usr/local/bin/blastn_add_taxonomy.py
+sudo ln -s /home/galaxy/Tools/galaxy-tool-BLAST/blastn.sh /home/galaxy/galaxy/tools/identify/blastn.sh
+sudo ln -s /home/galaxy/Tools/galaxy-tool-BLAST/blastn.xml /home/galaxy/galaxy/tools/identify/blastn.xml
+```
+Add the following line to /home/galaxy/galaxy/config/tool_conf.xml
+```
+<tool file="identify/blastn.xml" />
+```
+
 
