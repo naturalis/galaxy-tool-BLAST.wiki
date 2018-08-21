@@ -1,1 +1,2 @@
-Welcome to the galaxy-tool-BLAST wiki!
+# galaxy-tool-BLAST
+wrapper and scripts for blasting and finding taxonomy
