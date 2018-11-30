@@ -1,5 +1,5 @@
 ### Genbank
-**Pre-formatted blast database**
+**Pre-formatted blast database**<br />
 Downloading the full genbank database for BLAST
 ```
 update_blastdb --passive nt
