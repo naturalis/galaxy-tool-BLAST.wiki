@@ -4,7 +4,7 @@ Downloading the full genbank database for BLAST
 update_blastdb --passive nt
 for i in *.gz; do tar -xzvf $i; rm $i; done
 ```
-### sub-selections<br />
+### subselections<br />
 Genbank is big and always growing (https://www.ncbi.nlm.nih.gov/genbank/statistics/). Because of the amount of sequences it takes long to blast against this reference. Most of the times not all the sequences are needed with identifying amplicon data. With the following commands you can make sub-selections of genbank.
 
 **Download nt database**
