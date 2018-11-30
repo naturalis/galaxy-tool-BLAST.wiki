@@ -3,3 +3,4 @@
   * [Reference databases](https://github.com/naturalis/galaxy-tool-BLAST/wiki/3.-Reference-sequence-databases)
     * [Genbank](https://github.com/naturalis/galaxy-tool-BLAST/wiki/Reference-sequence-databases:-Genbank)
     * [BOLD](https://github.com/naturalis/galaxy-tool-BLAST/wiki/Reference-sequence-databases:-BOLD)
+    * [SILVA](https://github.com/naturalis/galaxy-tool-BLAST/wiki/Reference-sequence-databases:-SILVA)
