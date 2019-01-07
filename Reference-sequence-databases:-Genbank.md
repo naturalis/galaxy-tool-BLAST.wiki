@@ -40,6 +40,6 @@ unzip -j new_taxdump.zip "taxidlineage.dmp"
 ```
 **Get accessions from bacterial sequences**
 ```
-python get_accession_of_taxonid.py -t taxidlineage.dmp -i 2 -a nucl_gb.accession2taxid -o bacterial_accessions
+python utilities/genbank/get_accession_of_taxonid.py -t taxidlineage.dmp -i 2 -a nucl_gb.accession2taxid -o bacterial_accessions
 ```
 
