@@ -8,6 +8,7 @@ for i in *.gz; do tar -xzvf $i; rm $i; done
 Genbank is big and always growing (https://www.ncbi.nlm.nih.gov/genbank/statistics/). Because of the amount of sequences it takes long to blast against this reference. Most of the times not all the sequences are needed with identifying amplicon data. With the following commands you can make sub-selections of genbank.
 
 **Download nt database**
+We use the fasta file because there can be sequences missing in the pre-formatted database, a discussion about this can be found here:https://www.biostars.org/p/341915/
 ```
 wget ftp://ftp.ncbi.nlm.nih.gov/blast/db/FASTA/nt.gz
 gunzip nt.gz
