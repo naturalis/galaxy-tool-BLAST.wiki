@@ -20,7 +20,7 @@ sed '1d' nucl_gb.accession2taxid | awk '{print $2" "$3}' > accession_taxonid
 ```
 **Create sub-selections of the nt database** 
 ```
-utilities/filter_nt.py
+utilities/genbank/filter_nt.py
 ```
 **Now the selections are made, the fasta files need to be indexed**
 ```
