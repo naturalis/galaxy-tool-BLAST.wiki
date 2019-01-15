@@ -43,4 +43,7 @@ unzip -j new_taxdump.zip "taxidlineage.dmp"
 ```
 python utilities/genbank/get_accession_of_taxonid.py -t taxidlineage.dmp -i 2 -a nucl_gb.accession2taxid -o bacterial_accessions
 ```
-
+**Make the sub-selection**
+```
+python utilities/genbank/bacterial_genome_selection.py -db nt -a bacterial_accessions -o bacterial_genome_selection.fa
+```
