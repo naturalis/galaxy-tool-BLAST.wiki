@@ -1,1 +1,1 @@
-Reference sequence databases: SILVA
+### Create SILVA blast database with taxonomy<br />
