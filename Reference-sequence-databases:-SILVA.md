@@ -8,3 +8,6 @@ wget https://www.arb-silva.de/fileadmin/silva_databases/current/Exports/SILVA_13
 wget https://www.arb-silva.de/fileadmin/silva_databases/current/Exports/taxonomy/taxmap_slv_ssu_parc_132.txt.gz
 ```
 **Create fasta file with taxonomy**<br />
+```
+python utilities/silva/add_taxonomy_silva.py -f SILVA_132_SSUParc_tax_silva.fasta -t taxmap_slv_ssu_parc_132.txt -o SILVA_132_SSUParc_tax_silva_taxonomy.fasta    
+```
