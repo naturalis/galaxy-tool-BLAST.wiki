@@ -1,1 +1,1 @@
-Reference sequence databases: BOLD
+### Create a BOLD blast database with taxonomy<br />
