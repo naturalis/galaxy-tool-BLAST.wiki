@@ -32,6 +32,12 @@ sudo makeblastdb2.8.0 -in 16S.fa -dbtype nucl -taxid_map accession_taxonid -pars
 sudo makeblastdb2.8.0 -in matk.fa -dbtype nucl -taxid_map accession_taxonid -parse_seqids
 sudo makeblastdb2.8.0 -in rbcl.fa -dbtype nucl -taxid_map accession_taxonid -parse_seqids
 ```
+**Note: 16S selection**<br />
+For some reason if the fasta file is rather large you can only make a blast database if the accession_taxonid file contains only the accessions of the fasta file that will be used to make a blast database. With the following command and script you can make a specific taxonid mapping file.
+```
+
+```
+
 ### Bacterial genomes<br />
 This will make a selection of complete or partial genome sequences. Marker genes can be present in bacteria but are not always annotated. This selection can help with detecting bacteria in samples.  
 **Get taxidlineage file**
