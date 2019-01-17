@@ -9,7 +9,7 @@ It can happen that the fasta file is not complete, using the following script is
 ```
 utilities/bold/simplecheck_bold_sequences.sh
 ```
-The file will look like something like this, if the character "<" is found in the fasta file the line containing this character will be printed under the filename. In this case there is only something wrong with bold_fasta_files/Arthropoda_sequences.fasta. An error in the Arthropoda file is a known issue. 
+The file will look like something like this, if the text "Fatal error:" is found in the fasta file the line containing this text will be printed under the filename. In this case there is only something wrong with bold_fasta_files/Arthropoda_sequences.fasta. An error in the Arthropoda file is a known issue. 
 ```
 bold_fasta_files/Acanthocephala_sequences.fasta
 bold_fasta_files/Acoelomorpha_sequences.fasta
