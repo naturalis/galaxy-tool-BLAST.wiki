@@ -30,3 +30,9 @@ sh utilities/bold/simplecheck_bold_taxonomy.sh
 ```
 **Manually download the tsv and fasta that contain an error if downloaded with the api**<br />
 http://www.boldsystems.org/index.php/Public_SearchTerms?query=Arthropoda[tax]
+
+**Merge files together**<br />
+
+**Clean the file**<br />
+
+**Add taxonomy**<br />
