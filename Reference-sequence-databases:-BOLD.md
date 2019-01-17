@@ -15,10 +15,8 @@ bold_fasta_files/Acanthocephala_sequences.fasta
 bold_fasta_files/Acoelomorpha_sequences.fasta
 bold_fasta_files/Annelida_sequences.fasta
 bold_fasta_files/Arthropoda_sequences.fasta
-
 Fatal error: Uncaught <table style="border: 1px" cellspacing="0">
-<tr><td colspan="3" style="background: #ff9999"> <b>HTTP_Request2_MessageException</b>: Request timed out due to default_socket_timeout php.ini setting in <b>/usr/share/pear/HTTP/Request2/SocketWrapper.php</b> on line <b>167</b></td></tr>
-<tr><td colspan="3" style="background-color: #aaaaaa; text-align: center; font-weight: bold;">Exception trace</td></tr>
-<tr><td style="text-align: center; background: #cccccc; width:20px; font-weight: bold;">#</td><td style="text-align: center; background: #cccccc; font-weight: bold;">Function</td><td style="text-align: center; background: #cccccc; font-weight: bold;">Location</td></tr>
+bold_fasta_files/Ascomycota_sequences.fasta
+bold_fasta_files/Basidiomycota_sequences.fasta
 ...
 ```
