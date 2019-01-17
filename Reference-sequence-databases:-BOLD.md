@@ -2,7 +2,7 @@
 **Download fasta files**<br />
 The fasta files will be downloaded trough the api, every phylum has it's own fasta file. The files are placed in a folder called bold_fasta_files.
 ```
-sh utilities/bold/get_bold_taxonomy.sh
+sh utilities/bold/get_bold_sequences.sh
 ```
 **Check for errors**<br />
 It can happen that the fasta file is not complete, using the following script is a way to check this. Edit or move the script so it checks the right folder.
@@ -21,3 +21,10 @@ bold_fasta_files/Basidiomycota_sequences.fasta
 ...
 ```
 **Download taxonomy files**<br />
+```
+sh utilities/bold/get_bold_taxonomy.sh
+```
+**Check for errors**<br />
+```
+sh utilities/bold/simplecheck_bold_taxonomy.sh
+```
