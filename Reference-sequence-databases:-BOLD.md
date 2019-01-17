@@ -20,3 +20,4 @@ bold_fasta_files/Ascomycota_sequences.fasta
 bold_fasta_files/Basidiomycota_sequences.fasta
 ...
 ```
+**Download taxonomy files**<br />
