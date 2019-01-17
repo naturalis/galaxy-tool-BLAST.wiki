@@ -28,14 +28,14 @@ utilities/genbank/filter_nt.py
 sudo makeblastdb2.8.0 -in CO1.fa -dbtype nucl -taxid_map accession_taxonid -parse_seqids
 sudo makeblastdb2.8.0 -in 12S.fa -dbtype nucl -taxid_map accession_taxonid -parse_seqids
 sudo makeblastdb2.8.0 -in ITS.fa -dbtype nucl -taxid_map accession_taxonid -parse_seqids
-sudo makeblastdb2.8.0 -in 16S.fa -dbtype nucl -taxid_map accession_taxonid -parse_seqids
 sudo makeblastdb2.8.0 -in matk.fa -dbtype nucl -taxid_map accession_taxonid -parse_seqids
 sudo makeblastdb2.8.0 -in rbcl.fa -dbtype nucl -taxid_map accession_taxonid -parse_seqids
 ```
 **Note: 16S selection**<br />
 For some reason if the fasta file is rather large you can only make a blast database if the accession_taxonid file contains only the accessions of the fasta file that will be used to make a blast database. With the following command and script you can make a specific taxonid mapping file.
 ```
-
+python utilities/genbank/get_taxon_list.py -f 16S.fa -m accession_taxonid -o 16S_taxonid.map
+sudo makeblastdb2.8.0 -in 16S.fa -dbtype nucl -taxid_map 16S_taxonid.map -parse_seqids
 ```
 
 ### Bacterial genomes<br />
@@ -52,4 +52,9 @@ python utilities/genbank/get_accession_of_taxonid.py -t taxidlineage.dmp -i 2 -a
 **Make the sub-selection**
 ```
 python utilities/genbank/bacterial_genome_selection.py -db nt -a bacterial_accessions -o bacterial_genome_selection.fa
+```
+**Make the taxonid mapping file and create the blast database**
+```
+python utilities/genbank/get_taxon_list.py -f bacterial_genome_selection.fa -m accession_taxonid -o bacterial_genome_selection_taxonid.map
+sudo makeblastdb2.8.0 -in bacterial_genome_selection.fa -dbtype nucl -taxid_map bacterial_genome_selection_taxonid.map -parse_seqids
 ```
