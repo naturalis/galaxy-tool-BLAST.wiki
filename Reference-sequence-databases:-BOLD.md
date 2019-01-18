@@ -44,7 +44,10 @@ mv bold_taxonomy_files/bold_data.txt bold_taxonomy_files/Arthropoda_taxonomy.tsv
 ```
 
 **Merge files together**<br />
-
+```
+cat bold_fasta_files/*.fasta > bold_all_sequences.fa
+cat bold_taxonomy_files/*.tsv > bold_all_taxonomy.tsv
+```
 **Clean the file**<br />
 
 **Add taxonomy**<br />
