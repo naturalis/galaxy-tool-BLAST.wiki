@@ -29,7 +29,19 @@ sh utilities/bold/get_bold_taxonomy.sh
 sh utilities/bold/simplecheck_bold_taxonomy.sh
 ```
 **Manually download the tsv and fasta that contain an error if downloaded with the api and place them in the folder with the rest of the files**<br />
+
 http://www.boldsystems.org/index.php/Taxbrowser_Taxonpage?taxid=20
+```
+#remove incomplete file
+rm bold_fasta_files/Arthropoda_sequences.fasta
+#rename the manual downloaded file
+mv bold_fasta_files/fasta.fas bold_fasta_files/Arthropoda_sequences.fasta
+
+#remove incomplete file
+rm bold_taxonomy_files/Arthropoda_taxonomy.tsv
+#rename the manual downloaded file
+mv bold_taxonomy_files/bold_data.txt bold_taxonomy_files/Arthropoda_taxonomy.tsv 
+```
 
 **Merge files together**<br />
 
