@@ -52,4 +52,13 @@ cat bold_taxonomy_files/*.tsv > bold_all_taxonomy.tsv
 ```
 sed -e '/^[^>]/ s/-//g' bold_all_sequences.fa
 ```
+**Download GBIF for kingdom information**<br />
+```
+wget http://rs.gbif.org/datasets/backbone/backbone-current.zip
+unzip -j backbone-current.zip "Taxon.tsv"
+awk -F "\t" '{print $18"\t"$19"\t"$20"\t"$21"\t"$22"\t"$23}' Taxon.tsv > gbif_taxonomy.tsv
+```
 **Add taxonomy**<br />
+```
+utilities/bold/add_taxonomy_bold.py
+```
