@@ -49,5 +49,7 @@ cat bold_fasta_files/*.fasta > bold_all_sequences.fa
 cat bold_taxonomy_files/*.tsv > bold_all_taxonomy.tsv
 ```
 **Clean the file**<br />
-
+```
+sed -e '/^[^>]/ s/-//g' bold_all_sequences.fa
+```
 **Add taxonomy**<br />
