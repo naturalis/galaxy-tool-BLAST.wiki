@@ -67,3 +67,4 @@ utilities/bold/add_taxonomy_bold.py
 ```
 sudo makeblastdb2.8.0 -in bold_all_sequences_taxonomy.fa -dbtype nucl
 ```
+### Create filtered version<br />
