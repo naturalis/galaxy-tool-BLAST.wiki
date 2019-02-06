@@ -63,3 +63,7 @@ awk -F "\t" '{print $18"\t"$19"\t"$20"\t"$21"\t"$22"\t"$23}' Taxon.tsv > gbif_ta
 ```
 utilities/bold/add_taxonomy_bold.py
 ```
+**Create blast database**<br />
+```
+sudo makeblastdb2.8.0 -in bold_all_sequences_taxonomy.fa -dbtype nucl
+```
