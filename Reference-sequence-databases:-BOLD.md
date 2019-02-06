@@ -48,9 +48,10 @@ mv bold_taxonomy_files/bold_data.txt bold_taxonomy_files/Arthropoda_taxonomy.tsv
 cat bold_fasta_files/*.fasta > bold_all_sequences.fa
 cat bold_taxonomy_files/*.tsv > bold_all_taxonomy.tsv
 ```
-**Clean the file**<br />
+**Clean the files**<br />
 ```
 sed -e '/^[^>]/ s/-//g' bold_all_sequences.fa
+awk -F "\t" '{print $1"\t"$10"\t"$12"\t"$14"\t"$16"\t"$20"\t"$22}' > bold_all_taxonomy_filtered.tsv 
 ```
 **Download GBIF for kingdom information**<br />
 ```
