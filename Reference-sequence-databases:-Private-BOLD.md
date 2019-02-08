@@ -1,1 +1,1 @@
-This wiki page will be update later
+This wiki page will be updated later
