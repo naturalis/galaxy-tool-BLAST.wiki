@@ -61,7 +61,7 @@ awk -F "\t" '{print $18"\t"$19"\t"$20"\t"$21"\t"$22"\t"$23}' Taxon.tsv > gbif_ta
 ```
 **Add taxonomy**<br />
 ```
-utilities/bold/add_taxonomy_bold.py
+utilities/bold/add_taxonomy_bold.py -t bold_all_taxonomy_filtered.tsv -g gbif_taxonomy.tsv -b bold_all_sequences.fa -o bold_all_sequences_taxonomy.fa   
 ```
 **Create blast database**<br />
 ```
