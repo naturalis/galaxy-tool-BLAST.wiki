@@ -7,7 +7,7 @@
     * [UNITE](https://github.com/naturalis/galaxy-tool-BLAST/wiki/Reference-sequence-databases:-UNITE)
     * [16SMicrobial](https://github.com/naturalis/galaxy-tool-BLAST/wiki/Reference-sequence-databases:-16SMicrobial)
     * [Private BOLD](https://github.com/naturalis/galaxy-tool-BLAST/wiki/Reference-sequence-databases:-Private-BOLD)
-    * [custom](https://github.com/naturalis/galaxy-tool-BLAST/wiki/Reference-sequence-databases:-custom)
+    * [Custom](https://github.com/naturalis/galaxy-tool-BLAST/wiki/Reference-sequence-databases:-custom)
 
 
 
