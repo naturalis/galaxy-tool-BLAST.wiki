@@ -68,3 +68,8 @@ utilities/bold/add_taxonomy_bold.py -t bold_all_taxonomy_filtered.tsv -g gbif_ta
 sudo makeblastdb2.8.0 -in bold_all_sequences_taxonomy.fa -dbtype nucl
 ```
 ### Create filtered version<br />
+```
+utilities/bold/filter_bold_for_species.py -b bold_all_sequences_taxonomy.fa -o bold_all_sequences_taxonomy_species_only.fa
+vsearch --derep_fulllength bold_all_sequences_taxonomy_species_only.fa --output bold_all_sequences_taxonomy_species_only_nodups.fa
+sudo makeblastdb2.8.0 -in bold_all_sequences_taxonomy_species_only_nodups.fa -dbtype nucl
+```
