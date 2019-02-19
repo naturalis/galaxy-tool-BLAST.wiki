@@ -1,8 +1,8 @@
 ### Create UNITE blast database<br />
 **Download UNITE fasta file**<br />
 ```
-https://unite.ut.ee/sh_files/sh_general_release_10.10.2017.zip
-unzip sh_general_release_10.10.2017.zip
+https://files.plutof.ut.ee/doi/A1/C9/A1C964DFB03C2A1B37FA16784BA739C88F0941AC68560CEA54DD707F1CF00AC4.zip
+unzip A1C964DFB03C2A1B37FA16784BA739C88F0941AC68560CEA54DD707F1CF00AC4.zip
 ```
 **Change header**<br />
 ```
