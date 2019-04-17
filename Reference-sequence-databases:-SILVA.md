@@ -15,5 +15,5 @@ python utilities/silva/add_taxonomy_silva.py -f SILVA_132_SSUParc_tax_silva.fast
 ```
 **Make blast database**<br />
 ```
-sudo makeblastdb2.8.0 -in SILVA_132_SSUParc_tax_silva_taxonomy.fasta -dbtype nucl
+makeblastdb -in SILVA_132_SSUParc_tax_silva_taxonomy.fasta -dbtype nucl
 ```
