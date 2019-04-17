@@ -4,9 +4,29 @@ Downloading the full genbank database for BLAST
 update_blastdb.pl nt_v5 --blastdb_version 5 --passive
 for i in *.gz; do tar -xzvf $i; rm $i; done
 ```
-## The section below deprecated but can still be useful to create a database manual 
-### Subselections<br />
-Genbank is big and always growing (https://www.ncbi.nlm.nih.gov/genbank/statistics/). Because of the amount of sequences it takes long to blast against this reference. Most of the times not all the sequences are needed with identifying amplicon data. With the following commands you can make sub-selections of genbank.
+### Sub-selections<br />
+Genbank is big and always growing (https://www.ncbi.nlm.nih.gov/genbank/statistics/). Because of the amount of sequences it takes long to blast against this reference. Most of the time not all the sequences are needed with identifying amplicon data. With the snakefile (utilities/genbank/Snakefile) you can create the sub-selections.
+<br />
+First create a conda environment
+```
+conda env create -f utilities/environment.yml
+```
+Go to the utilities folder of genbank
+```
+cd galaxy-tool-BLAST/utilities/genbank
+```
+Activate the environment
+```
+conda activate snakemake37
+```
+To create the databases execute the snakefile
+```
+snakemake -j 6
+```
+
+## The section below deprecated but can still be useful to create a database manually
+### Sub-selections<br />
+Genbank is big and always growing (https://www.ncbi.nlm.nih.gov/genbank/statistics/). Because of the amount of sequences it takes long to blast against this reference. Most of the time not all the sequences are needed with identifying amplicon data. With the following commands you can make sub-selections of genbank.
 
 **Download nt database**<br />
 We use the fasta file because there can be sequences missing in the pre-formatted database, a discussion about this can be found here:https://www.biostars.org/p/341915/
