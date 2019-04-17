@@ -31,4 +31,4 @@ When the snakemake pipeline is done there will be an output folder containing fo
     </param>
 </macro>
 ```
-This galaxy blast tool can add taxonomy information to the blast hits. For the genbank references the files 
+This galaxy blast tool can add taxonomy information to the blast hits. For the genbank references the files merged.dmp and rankedlineage.dmp are needed. The files are being downloaded bij de snakefile and you can find them in the output/taxonomy folder.  
