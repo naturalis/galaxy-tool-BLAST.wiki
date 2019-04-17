@@ -8,7 +8,7 @@
     * [16SMicrobial](https://github.com/naturalis/galaxy-tool-BLAST/wiki/Reference-sequence-databases:-16SMicrobial)
     * [Private BOLD](https://github.com/naturalis/galaxy-tool-BLAST/wiki/Reference-sequence-databases:-Private-BOLD)
     * [Custom](https://github.com/naturalis/galaxy-tool-BLAST/wiki/Reference-sequence-databases:-custom)
-  * [Automated pipeline](https://github.com/naturalis/galaxy-tool-BLAST/wiki/Automated-pipeline)
+  * [Automated pipelines](https://github.com/naturalis/galaxy-tool-BLAST/wiki/Automated-pipeline)
 
 
 
