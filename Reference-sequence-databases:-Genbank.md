@@ -31,4 +31,8 @@ When the snakemake pipeline is done there will be an output folder containing fo
     </param>
 </macro>
 ```
-This galaxy blast tool can add taxonomy information to the blast hits. For the genbank references the files merged.dmp and rankedlineage.dmp are needed. The files are being downloaded bij de snakefile and you can find them in the output/taxonomy folder.  
+This galaxy blast tool can add taxonomy information to the blast hits. For the genbank references the files merged.dmp and rankedlineage.dmp are needed. The files are being downloaded bij de snakefile and you can find them in the output/taxonomy folder. You can move them to a location of choice. The path of that location need to be added to the blastn.sh file. See example below.
+```
+$SCRIPTDIR"/blastn_add_taxonomy.py" -i $outlocation'/files/' -t /home/galaxy/Tools/galaxy-tool-BLAST/utilities/genbank/output/taxonomy/rankedlineage.dmp -m /home/galaxy/Tools/galaxy-tool-BLAST/utilities/genbank/output/taxonomy/merged.dmp -ts "${9}" -taxonomy_db $outlocation"/taxonomy_db2" -bold_db $outlocation"/bold_db"
+
+``` 
