@@ -1,7 +1,7 @@
 ### Pre-formatted blast database<br />
 Downloading the full genbank database for BLAST
 ```
-update_blastdb --passive nt
+update_blastdb.pl nt_v5 --blastdb_version 5 --passive
 for i in *.gz; do tar -xzvf $i; rm $i; done
 ```
 ### Subselections<br />
