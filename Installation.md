@@ -1,3 +1,4 @@
+## This page is deprecated and will be modified later
 ## Prerequisites
 For now BLAST 2.6.0 is beeing used. Version 2.7.1 contains a bug and is unable to retrieve taxonomy information for tabular output. To install BLAST the following commands are used.
 ```
