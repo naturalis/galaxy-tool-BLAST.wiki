@@ -26,8 +26,8 @@ snakemake -j 6
 When the snakemake pipeline is done there will be an output folder containing folders for each sub-selection. You can move the folders to a destination of choice. To use the blast database in galaxy the path of the database need to be added to the blastn.xml file. See the example below.
 ```
         <macro name="local_databases">
-        <param name="database" type="select" multiple="true" label="Database">
+            <param name="database" type="select" multiple="true" label="Database">
             <option value="/home/galaxy/Tools/galaxy-tool-BLAST/utilities/silva/output/SILVA/18S.fa" label="18S">18S Genbank</option>
-        </param>
+            </param>
         </macro>
 ```
