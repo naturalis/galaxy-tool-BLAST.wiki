@@ -1,6 +1,7 @@
 ### Create a BOLD blast database with taxonomy<br />
 First you need to manually download the tsv and fasta for the Arthropoda data with a webbrowser, this is because somehow the API cant do it properly. The public data can be found here: http://www.boldsystems.org/index.php/Taxbrowser_Taxonpage?taxid=20, you need sequences.fasta and specimens.tsv. Add the location of the downloaded files to the config.yml file.<br />
-Create a conda environment
+<br />
+Create a conda environment (if not created before)
 ```
 conda env create -f utilities/snakemake37_environment.yml
 ```
