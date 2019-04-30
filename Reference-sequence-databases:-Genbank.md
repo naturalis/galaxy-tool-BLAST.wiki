@@ -9,7 +9,7 @@ Genbank is big and always growing (https://www.ncbi.nlm.nih.gov/genbank/statisti
 <br />
 First create a conda environment
 ```
-conda env create -f utilities/environment.yml
+conda env create -f utilities/snakemake37_environment.yml
 ```
 Go to the utilities folder of genbank
 ```
