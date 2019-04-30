@@ -21,7 +21,7 @@ When the snakemake pipeline is done there will be an output folder containing fo
 ```
 <macro name="local_databases">
     <param name="database" type="select" multiple="true" label="Database">
-        <option value="galaxy-tool-BLAST/utilities/bold/output/BOLD/BOLD.fa" label="bold">BOLD</option>
+        <option value="galaxy-tool-BLAST/utilities/bold/output/BOLD/bold_all_sequences_taxonomy.fa" label="bold">BOLD</option>
     </param>
 </macro>
 ```
