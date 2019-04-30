@@ -1,3 +1,7 @@
+### Create a BOLD blast database with taxonomy<br />
+First you need to manually download the tsv and fasta for the Arthropoda data with a webbrowser, this is because somehow the API cant do it properly. The public data can be found here: http://www.boldsystems.org/index.php/Taxbrowser_Taxonpage?taxid=20, you need sequences.fasta and specimens.tsv.<br />
+
+
 ## The description below is made for the manual creation of the database and is deprecated but can still be useful
 ### Create a BOLD blast database with taxonomy<br />
 **Download fasta files**<br />
