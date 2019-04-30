@@ -1,3 +1,4 @@
+## The description below is made for the manual creation of the database and is deprecated but can still be useful
 ### Create a BOLD blast database with taxonomy<br />
 **Download fasta files**<br />
 The fasta files will be downloaded trough the api, every phylum has it's own fasta file. The files are placed in a folder called bold_fasta_files.
