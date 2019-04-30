@@ -1,6 +1,29 @@
 ### Create a BOLD blast database with taxonomy<br />
 First you need to manually download the tsv and fasta for the Arthropoda data with a webbrowser, this is because somehow the API cant do it properly. The public data can be found here: http://www.boldsystems.org/index.php/Taxbrowser_Taxonpage?taxid=20, you need sequences.fasta and specimens.tsv. Add the location of the downloaded files to the config.yml file.<br />
-
+Create a conda environment
+```
+conda env create -f utilities/snakemake37_environment.yml
+```
+Go to the utilities folder of BOLD
+```
+cd galaxy-tool-BLAST/utilities/bold
+```
+Activate the environment
+```
+conda activate snakemake37
+```
+To create the databases execute the snakefile
+```
+snakemake -j 6
+```
+When the snakemake pipeline is done there will be an output folder containing folders for each BOLD indexed databases. You can move the folders to a destination of choice. To use the blast database in galaxy the path of the database need to be added to the blastn.xml file. See the example below.
+```
+<macro name="local_databases">
+    <param name="database" type="select" multiple="true" label="Database">
+        <option value="galaxy-tool-BLAST/utilities/bold/output/BOLD/BOLD.fa" label="bold">BOLD</option>
+    </param>
+</macro>
+```
 
 
 ## The description below is made for the manual creation of the database and is deprecated but can still be useful
