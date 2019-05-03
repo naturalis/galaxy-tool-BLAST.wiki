@@ -11,15 +11,11 @@ First create a conda environment
 ```
 conda env create -f utilities/snakemake37_environment.yml
 ```
-Go to the utilities folder of genbank
-```
-cd galaxy-tool-BLAST/utilities/genbank
-```
 Activate the environment
 ```
 conda activate snakemake37
 ```
-To create the databases execute the snakefile
+To create the databases execute the snakefile (This pipeline has an output over 250GB)
 ```
 snakemake -j 6
 ```
