@@ -24,3 +24,7 @@ execute script to add kingdom
 ```
 python3 add_taxonomy_private_bold.py -i bold_naturalis_ITS.fas -g gbif_taxonomy.tsv -o bold_naturalis_ITS_taxonomy.fa
 ```
+Create the database
+```
+makeblastdb -in bold_naturalis_ITS_taxonomy.fa -dbtype nucl -blastdb_version 5
+```
