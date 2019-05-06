@@ -8,7 +8,7 @@ The headers should look like this:
 ```
 >NLFLM009-12|Schoenoplectus lacustris|Magnoliophyta|Liliopsida|Poales|Cyperaceae|Schoenoplectus|Schoenoplectus lacustris
 ```
-Download the gbif backbone data, this is for adding the kingdom 
+Download the gbif backbone data, this is for adding the kingdom later
 ```
 wget http://rs.gbif.org/datasets/backbone/backbone-current.zip
 ```
