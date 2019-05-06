@@ -14,5 +14,5 @@ unzip -j backbone-current.zip "Taxon.tsv"
 ```
 extract only the necessary columns
 ```
-awk -F "\t" '{{print $18"\t"$19"\t"$20"\t"$21"\t"$22"\t"$23}}' Taxon.tsv > gbif_taxonomy.tsv
+awk -F "\t" '{print $18"\t"$19"\t"$20"\t"$21"\t"$22"\t"$23}' Taxon.tsv > gbif_taxonomy.tsv
 ```
