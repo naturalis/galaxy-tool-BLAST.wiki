@@ -1,1 +1,1 @@
-walkthrough manual
+This documentation page takes you by the hand and walks with you trough the code from input to output. Reading this documentation can help you to easier find bugs or make adjustments.   
