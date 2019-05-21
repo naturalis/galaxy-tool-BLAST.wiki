@@ -30,7 +30,16 @@ More info about ```-outfmt``` options can be found here: https://www.ncbi.nlm.ni
 <br />
 <br />
 **From here on we walk trough the code:**
-
+```
+def make_output_folders():
+    """
+    Output en work folders are created. The wrapper uses these folders to save the files that are used between steps.
+    args.out_folder contains the path of the output folder
+    """
+    call(["mkdir", "-p", args.out_folder.strip()])
+    call(["mkdir", args.out_folder.strip() + "/files"])
+    call(["mkdir", args.out_folder.strip() + "/fasta"])
+```
 
 
 
