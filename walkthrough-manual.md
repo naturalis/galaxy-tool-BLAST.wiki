@@ -7,6 +7,7 @@ It all starts with executing blastn_wrapper.py
 blastn_wrapper.py -i [input] -it [input type] -of [output folder] -bt [blast task] -bm [max_target_seqs] -dbt [blast database type] -db [database] -id [identity treshold] -cov [coverage treshold] -outfmt [output format]
 ```
 Parameter explanation:
+
 | param | Description |
 | --- | --- |
 | -i [input] | List all new or modified files |
