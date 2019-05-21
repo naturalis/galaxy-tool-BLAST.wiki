@@ -19,7 +19,7 @@ Activate the environment
 ```
 conda activate snakemake37
 ```
-To create the databases execute the snakefile (This pipeline has an output over 250GB)
+To create the databases execute the snakefile (This pipeline has an output over 350GB)
 ```
 snakemake -j 6
 ```
