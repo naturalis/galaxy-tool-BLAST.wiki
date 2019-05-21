@@ -29,7 +29,8 @@ blastn_wrapper.py -i test.fasta -it fasta -of /home/ubuntu/testsample_output -bt
 More info about ```-outfmt``` options can be found here: https://www.ncbi.nlm.nih.gov/books/NBK279684/ this piece of documentation describes only the ```custom_taxonomy``` option which is the power of this tool and makes it unique.
 <br />
 <br />
-**From here on we walk trough the code:**
+### From here on we walk trough the code:<br />
+
 ```python
 def make_output_folders():
     """
