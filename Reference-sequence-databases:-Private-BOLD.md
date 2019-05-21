@@ -1,9 +1,9 @@
 This page describes the method for creating a blast database of private bold data.<br />
 <br />
 First of all, you need to download your sequences:
-```
+
 ![](https://github.com/naturalis/galaxy-tool-BLAST/blob/master/utilities/private_bold/bold_screenshot_cutted.png)
-```
+
 The headers should look like this:
 ```
 >NLFLM009-12|Schoenoplectus lacustris|Magnoliophyta|Liliopsida|Poales|Cyperaceae|Schoenoplectus|Schoenoplectus lacustris
