@@ -30,11 +30,11 @@ More info about ```-outfmt``` options can be found here: https://www.ncbi.nlm.ni
 <br />
 <br />
 ### From here on we walk trough the code:<br />
-**1. Output and them folders are being created**
+**1. Output and them folders are being created**<br />
 This function is called in the main(), it simply creates some folders. Based on the example command the following folder will be made:<br />
 /home/ubuntu/testsample_output<br />
 /home/ubuntu/testsample_output/files<br />
-/home/ubuntu/testsample_output/fasta<br />
+/home/ubuntu/testsample_output/fasta<br /><br />
 ```python
 def make_output_folders():
     """
