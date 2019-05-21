@@ -12,5 +12,5 @@ sed -i 's/ë/e/g' UNITE.fa
 ```
 **Make blast database**<br />
 ```
-sudo makeblastdb -in UNITE.fa -dbtype nucl
+makeblastdb -in UNITE.fa -dbtype nucl
 ```
