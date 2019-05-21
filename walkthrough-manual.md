@@ -15,11 +15,16 @@ blastn_wrapper.py -i [input] -it [input type] -of [output folder] -bt [blast tas
 | -of [output folder] | name of the folder to store the output and temp files, automatically created |
 | -bt [blast task] | blastn or megablast |
 | -bm [max_target_seqs] | maximum number hits to write to the output (-max_target_seqs or -num_alignments)  |
-| -dbt [blast database type] | user input or locally already present on the Naturalis galaxy server |
+| -dbt [blast database type] | user (fasta file) or local (already indexed fasta file) |
 | -db [database] | path to the blast database |
 | -id [identity treshold] | identity treshold for blast (-perc_identity) |
 | -cov [coverage treshold] | coverage treshold |
 | -outfmt [output format] | blast outfmt format, ['0', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11','custom_taxonomy'] |
 
-
+**Example:**
+A "real life" command to execute this script would look like something like this
+```
+blastn_wrapper.py -i test.fasta -it fasta -of /home/ubuntu/testsample_output -bt megablast -bm 1 -dbt local -db my/databases/nt -id 98 -cov 80 -outfmt custom_taxonomy
+```
+More info about ```-outfmt``` options can be found here: https://www.ncbi.nlm.nih.gov/books/NBK279684/ this piece of documentation describes the ```custom_taxonomy``` option. 
 More to come... 
