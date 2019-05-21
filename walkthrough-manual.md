@@ -26,5 +26,11 @@ A "real life" command to execute this script would look like something like this
 ```
 blastn_wrapper.py -i test.fasta -it fasta -of /home/ubuntu/testsample_output -bt megablast -bm 1 -dbt local -db my/databases/nt -id 98 -cov 80 -outfmt custom_taxonomy
 ```
-More info about ```-outfmt``` options can be found here: https://www.ncbi.nlm.nih.gov/books/NBK279684/ this piece of documentation describes the ```custom_taxonomy``` option. 
+More info about ```-outfmt``` options can be found here: https://www.ncbi.nlm.nih.gov/books/NBK279684/ this piece of documentation describes only the ```custom_taxonomy``` option which is the power of this tool and makes it unique.
+<br />
+**From here on we walk trough the code:**
+
+
+
+
 <br />More to come... 
