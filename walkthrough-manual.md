@@ -30,7 +30,7 @@ More info about ```-outfmt``` options can be found here: https://www.ncbi.nlm.ni
 <br />
 <br />
 **From here on we walk trough the code:**
-```
+```python
 def make_output_folders():
     """
     Output en work folders are created. The wrapper uses these folders to save the files that are used between steps.
