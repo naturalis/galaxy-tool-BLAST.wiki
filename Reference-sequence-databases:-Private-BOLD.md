@@ -2,7 +2,7 @@ This page describes the method for creating a blast database of private bold dat
 <br />
 First of all, you need to download your sequences:
 ```
-[image will be uploaded later]
+![](https://github.com/naturalis/galaxy-tool-BLAST/blob/master/utilities/private_bold/bold_screenshot_cutted.png)
 ```
 The headers should look like this:
 ```
