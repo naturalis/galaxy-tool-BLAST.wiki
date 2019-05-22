@@ -94,8 +94,10 @@ If the user used the parameter ```-dbt``` the user wants to use a fasta file as 
 <br />
 
 **6. blasting**<br />
+
 The actual blasting is done by the last function in ```main()``` called ```blast_fasta()```. Below a simple break-down:
 <br />
+
 Loop trough the fasta files, if the user's input was a fasta file the list will contain only that one file
 ```
 files = [x for x in sorted(glob.glob(args.out_folder.strip() + "/fasta/*.fa"))]
@@ -110,6 +112,7 @@ admin_log(out="BLAST: blasting " +str(os.path.basename(query)), error=None, func
 output_name = "blast_" + os.path.splitext(os.path.basename(query))[0] + ".tabular"
 blast_command = create_blast_command(query, output_name)
 ```
+
 <br />
 This executes the created blast command
 ```
