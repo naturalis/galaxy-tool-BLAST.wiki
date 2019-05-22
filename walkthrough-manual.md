@@ -56,15 +56,18 @@ def unpack_or_cp():
         admin_log(cp_out, cp_error)
 ```
 <br />
+
 **3. Extension check and rename**<br />
 The third step is executing the extension_check_and_rename() function in main(). This function does a quick check if the input is in fasta format and renames the files. Some users tend to give file names that are not compatible with other downstream analyses. Below a simple break-down:<br />
 <br />
+
 Create list of files present in /home/ubuntu/testsample_output/fasta and loop trough that list
 ```python
 files = [os.path.basename(x) for x in sorted(glob.glob(args.out_folder.strip() + "/fasta/*"))]
 for x in files:
 ```
 Check if the file is a valid fasta and rename. Renaming means that the characters dash, dot and space are replaced if present with an underscore. Non valid fasta files will be removed.
+
 ```python
 if check_if_fasta(args.out_folder.strip() + "/fasta/" + x):
    fastafile = os.path.splitext(x)[0].translate((string.maketrans("-. ", "___"))) + ".fa"
