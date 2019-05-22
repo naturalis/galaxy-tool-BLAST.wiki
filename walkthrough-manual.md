@@ -31,21 +31,31 @@ More info about ```-outfmt``` options can be found here: https://www.ncbi.nlm.ni
 <br />
 ### From here on we walk trough the code:<br />
 **1. Output and them folders are being created**<br />
-This function is called in the main(), it simply creates some folders. Based on the example command the following folder will be made:<br />
+This function is called in the main(), it simply creates some folders. Based on the example command the following folder will be made:<br /><br />
 /home/ubuntu/testsample_output<br />
 /home/ubuntu/testsample_output/files<br />
 /home/ubuntu/testsample_output/fasta<br /><br />
 ```python
 def make_output_folders():
-    """
-    Output en work folders are created. The wrapper uses these folders to save the files that are used between steps.
-    args.out_folder contains the path of the output folder
-    """
     call(["mkdir", "-p", args.out_folder.strip()])
     call(["mkdir", args.out_folder.strip() + "/files"])
     call(["mkdir", args.out_folder.strip() + "/fasta"])
 ```
+<br />
+**2. Unpack or copy**<br />
+This is the second function called in the main(). If the user choose to input a zip file it will be unpacked and the containing files will be written to /home/ubuntu/testsample_output/fasta. If the user choose to input a single fasta file it will be copied to the /home/ubuntu/testsample_output/fasta folder. The function looks like this:
+```python
+def unpack_or_cp():
+    if args.input_type == "zip":
+        zip_out, zip_error = Popen(["unzip", args.input, "-d", args.out_folder.strip() + "/fasta"], stdout=PIPE,stderr=PIPE).communicate()
+        admin_log(zip_out, zip_error)
+    else:
+        cp_out, cp_error = Popen(["cp", args.input, args.out_folder.strip() + "/fasta"], stdout=PIPE,stderr=PIPE).communicate()
+        admin_log(cp_out, cp_error)
+```
 
+**3. Extension check and rename**<br />
+    
 
 
 <br />More to come... 
