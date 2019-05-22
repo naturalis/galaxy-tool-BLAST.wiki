@@ -42,6 +42,7 @@ def make_output_folders():
     call(["mkdir", args.out_folder.strip() + "/fasta"])
 ```
 <br />
+
 **2. Unpack or copy**<br />
 This is the second function called in the main(). If the user choose to input a zip file it will be unpacked and the containing files will be written to /home/ubuntu/testsample_output/fasta. If the user choose to input a single fasta file it will be copied to the /home/ubuntu/testsample_output/fasta folder. The function looks like this:
 
