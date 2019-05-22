@@ -55,14 +55,39 @@ def unpack_or_cp():
         cp_out, cp_error = Popen(["cp", args.input, args.out_folder.strip() + "/fasta"], stdout=PIPE,stderr=PIPE).communicate()
         admin_log(cp_out, cp_error)
 ```
-
+<br />
 **3. Extension check and rename**<br />
 The third step is executing the extension_check_and_rename() function in main(). This function does a quick check if the input is in fasta format and renames the files. Some users tend to give file names that are not compatible with other downstream analyses. Below a simple break-down:<br />
 <br />
 Create list of files present in /home/ubuntu/testsample_output/fasta and loop trough that list
 ```python
-    files = [os.path.basename(x) for x in sorted(glob.glob(args.out_folder.strip() + "/fasta/*"))]
-    for x in files:
+files = [os.path.basename(x) for x in sorted(glob.glob(args.out_folder.strip() + "/fasta/*"))]
+for x in files:
 ```
+Check if the file is a valid fasta and rename. Renaming means that the characters dash, dot and space are replaced if present with an underscore. Non valid fasta files will be removed.
+```python
+if check_if_fasta(args.out_folder.strip() + "/fasta/" + x):
+   fastafile = os.path.splitext(x)[0].translate((string.maketrans("-. ", "___"))) + ".fa"
+   if x != fastafile:
+       call((["mv", args.out_folder.strip() + "/fasta/" + x, args.out_folder.strip() + "/fasta/" + fastafile]))
+else:
+    admin_log(error="Problems with fasta file, file will be ignored: " + x,function="extension_check")
+    call(["rm", args.out_folder.strip() + "/fasta/" + x])
+```
+If the /home/ubuntu/testsample_output/fasta folder is empty the script stops
+```python
+if not os.listdir(args.out_folder.strip() + "/fasta/"):
+    admin_log(error="No fasta file found", function="extension_check")
+    sys.exit("No fasta file found")
+```
+<br />
+**4. Write header to output file**<br />
+Step 4 is a simple function that writes the header to the outputfile. This function is called make_head_line() and is executed from the main()
+<br />
+**5. Create blast database if necessary**<br />
+If the user used the parameter ```-dbt``` the user wants to use a fasta file as reference. If so, before blasting a blast database need to be created. This is done by the ```make_user_database()``` function.
+<br />
+**6. blasting**<br />
+The actual blasting is done by the last function in ```main()``` called ```blast_fasta()``` 
 
 <br />More to come... 
