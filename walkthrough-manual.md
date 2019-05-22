@@ -143,7 +143,8 @@ This code gives the output files a header
 ```
 <br />
 
-The blasting part itself is now done. You can find the outputfiles in /home/ubuntu/testsample_output/files
+The blasting part itself is now done. You can find the outputfiles in /home/ubuntu/testsample_output/files but we are not finished yet.
 <br />
 ### Adding taxonomy with blastn_add_taxonomy.py<br />
+After blasting you can add taxonomy information with the python script blastn_add_taxonomy.py. This script is written with a more object oriented approach. You can find the classes in the add_taxonomy_scripts folder. 
 <br />More to come... 
