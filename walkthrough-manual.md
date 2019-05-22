@@ -45,7 +45,7 @@ def make_output_folders():
 **2. Unpack or copy**<br />
 This is the second function called in the main(). If the user choose to input a zip file it will be unpacked and the containing files will be written to /home/ubuntu/testsample_output/fasta. If the user choose to input a single fasta file it will be copied to the /home/ubuntu/testsample_output/fasta folder. The function looks like this:
 
-```
+```python
 def unpack_or_cp():
     if args.input_type == "zip":
         zip_out, zip_error = Popen(["unzip", args.input, "-d", args.out_folder.strip() + "/fasta"], stdout=PIPE,stderr=PIPE).communicate()
@@ -56,7 +56,7 @@ def unpack_or_cp():
 ```
 
 **3. Extension check and rename**<br />
-    
+The third step is executing the extension_check_and_rename() function in main(). This function does a quick check if the input is in fasta format and renames the files. Some users tend to give file names that are not compatible with other downstream analyses.      
 
 
 <br />More to come... 
