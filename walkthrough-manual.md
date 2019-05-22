@@ -132,7 +132,9 @@ if args.coverage and args.outfmt == "custom_taxonomy":
 ```
 
 <br />
+
 This code gives the output files a header
+
 ```
         cat_out, cat_error = Popen("cat "+ args.out_folder.strip() + "/files/head_line.txt "+ args.out_folder.strip() + "/files/" + output_name.strip()+ " > "+ args.out_folder.strip() + "/files/head_" + output_name.strip(), stdout=PIPE, stderr=PIPE, shell=True).communicate()
         admin_log(cat_out, cat_error, "cat:" + str(os.path.basename(query)))
