@@ -142,6 +142,8 @@ This code gives the output files a header
         admin_log(mv_out, mv_error, "mv:" + str(os.path.basename(query)))
 ```
 <br />
-The blasting part itself is now done. You can find the outputfiles in /home/ubuntu/testsample_output/files<br />
-### Blasting with blastn_wrapper.py<br />
+
+The blasting part itself is now done. You can find the outputfiles in /home/ubuntu/testsample_output/files
+<br />
+### Adding taxonomy with blastn_add_taxonomy.py<br />
 <br />More to come... 
