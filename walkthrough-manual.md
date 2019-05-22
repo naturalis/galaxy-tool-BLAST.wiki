@@ -141,5 +141,7 @@ This code gives the output files a header
         mv_out, mv_error = Popen(["mv", args.out_folder.strip() + "/files/head_" + output_name.strip(), args.out_folder.strip() + "/files/" + output_name.strip()], stdout=PIPE, stderr=PIPE).communicate()
         admin_log(mv_out, mv_error, "mv:" + str(os.path.basename(query)))
 ```
-
+<br />
+The blasting part itself is now done. You can find the outputfiles in /home/ubuntu/testsample_output/files<br />
+### Blasting with blastn_wrapper.py<br />
 <br />More to come... 
