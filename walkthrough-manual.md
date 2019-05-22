@@ -94,6 +94,26 @@ If the user used the parameter ```-dbt``` the user wants to use a fasta file as 
 <br />
 
 **6. blasting**<br />
-The actual blasting is done by the last function in ```main()``` called ```blast_fasta()``` 
-
+The actual blasting is done by the last function in ```main()``` called ```blast_fasta()```. Below a simple break-down:
+<br />
+Loop trough the fasta files, if the user's input was a fasta file the list will contain only that one file
+```
+files = [x for x in sorted(glob.glob(args.out_folder.strip() + "/fasta/*.fa"))]
+#just an extra check
+file_count_check(files)
+for query in files:
+```
+<br />
+Some log text is created, a output name is set and the blast command is created
+```
+admin_log(out="BLAST: blasting " +str(os.path.basename(query)), error=None, function="blast")
+output_name = "blast_" + os.path.splitext(os.path.basename(query))[0] + ".tabular"
+blast_command = create_blast_command(query, output_name)
+```
+<br />
+This executes the created blast command
+```
+blast_out, blast_error = Popen(blast_command, stdout=PIPE,stderr=PIPE).communicate()
+admin_log(blast_out, blast_error, "blasting:"+str(os.path.basename(query)))
+```
 <br />More to come... 
