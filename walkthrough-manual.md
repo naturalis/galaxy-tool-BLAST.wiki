@@ -123,11 +123,14 @@ blast_out, blast_error = Popen(blast_command, stdout=PIPE,stderr=PIPE).communica
 admin_log(blast_out, blast_error, "blasting:"+str(os.path.basename(query)))
 ```
 <br />
+
 If the user used the parameter ```-cov``` and ```-outfmt custom_taxonomy``` there will be filtered on a coverage threshold. This is a separate function because blast does not have a coverage parameter. 
+
 ```
 if args.coverage and args.outfmt == "custom_taxonomy":
     coverage_filter(args.out_folder.strip() + "/files/" + output_name.strip())
 ```
+
 <br />
 This code gives the output files a header
 ```
