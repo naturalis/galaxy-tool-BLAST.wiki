@@ -84,12 +84,15 @@ if not os.listdir(args.out_folder.strip() + "/fasta/"):
     sys.exit("No fasta file found")
 ```
 <br />
+
 **4. Write header to output file**<br />
 Step 4 is a simple function that writes the header to the outputfile. This function is called make_head_line() and is executed from the main()
 <br />
+
 **5. Create blast database if necessary**<br />
 If the user used the parameter ```-dbt``` the user wants to use a fasta file as reference. If so, before blasting a blast database need to be created. This is done by the ```make_user_database()``` function.
 <br />
+
 **6. blasting**<br />
 The actual blasting is done by the last function in ```main()``` called ```blast_fasta()``` 
 
