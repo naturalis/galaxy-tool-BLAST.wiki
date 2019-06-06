@@ -1,38 +1,47 @@
-## This page is deprecated and will be modified later
-## Prerequisites
-For now BLAST 2.6.0 is beeing used. Version 2.7.1 contains a bug and is unable to retrieve taxonomy information for tabular output. To install BLAST the following commands are used.
-```
-cd /home/galaxy/Tools/
-sudo wget ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/2.6.0/ncbi-blast-2.6.0+-x64-linux.tar.gz
-sudo tar xvzf ncbi-blast-2.6.0+-x64-linux.tar.gz
-sudo rm ncbi-blast-2.6.0+-x64-linux.tar.gz
-sudo chmod 777 ncbi-blast-2.6.0+/bin/*
-sudo ln -s /home/galaxy/Tools/ncbi-blast-2.6.0+/bin/blastn /usr/local/bin/blastn2.6.0
-sudo ln -s /home/galaxy/Tools/ncbi-blast-2.6.0+/bin/makeblastdb /usr/local/bin/makeblastdb2.6.0
-```
-To make the blast databases, BLAST 2.8.0 will be used. 
-```
-cd /home/galaxy/Tools/
-sudo wget ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/2.8.0alpha/ncbi-blast-2.8.0-alpha+-x64-linux.tar.gz
-sudo tar xvzf ncbi-blast-2.8.0-alpha+-x64-linux.tar.gz
-sudo rm ncbi-blast-2.8.0-alpha+-x64-linux.tar.gz
-sudo chmod 777 ncbi-blast-2.8.0+/bin/*
-sudo ln -s /home/galaxy/Tools/
-sudo ln -s /home/galaxy/Tools/ncbi-blast-2.8.0+/bin/makeblastdb /usr/local/bin/makeblastdb2.8.0
-```
-## Adding to Naturalis galaxy
+# galaxy-tool-BLAST
+Wrapper for BLASTn, this repo can be used for the new (03-04-2019) galaxy 19.01 Naturalis server. The old galaxy 16.04 server is not supported anymore with this tool. This repo contains wrappers and scripts for blasting and finding taxonomy. See the wiki for some extra info about the reference databases https://github.com/naturalis/galaxy-tool-BLAST/wiki
+
+## Getting Started
+### Prerequisites
+**BLAST 2.8.1+**<br />
+NOTE: This is not the newest blast+ version, but somehow version 2.9.0 gives an error when creating a blast reference database.
 ```
 cd /home/galaxy/Tools
-sudo git clone https://github.com/naturalis/galaxy-tool-BLAST
-sudo chmod 777 galaxy-tool-BLAST/*
-sudo ln -s /home/galaxy/Tools/galaxy-tool-BLAST/blastn_wrapper.py /usr/local/bin/blastn_wrapper.py
-sudo ln -s /home/galaxy/Tools/galaxy-tool-BLAST/blastn_add_taxonomy.py /usr/local/bin/blastn_add_taxonomy.py
-sudo ln -s /home/galaxy/Tools/galaxy-tool-BLAST/blastn.sh /home/galaxy/galaxy/tools/identify/blastn.sh
-sudo ln -s /home/galaxy/Tools/galaxy-tool-BLAST/blastn.xml /home/galaxy/galaxy/tools/identify/blastn.xml
+wget https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/2.8.1/ncbi-blast-2.8.1+-x64-linux.tar.gz
+tar xzvf ncbi-blast-2.8.1+-x64-linux.tar.gz
+rm ncbi-blast-2.8.1+-x64-linux.tar.gz
+chmod 777 ncbi-blast-2.8.1+/bin/*
+```
+Add the blast programs to /usr/local/bin for convenience
+```
+sudo ln -s /home/galaxy/Tools/ncbi-blast-2.8.1+/bin/makeblastdb /usr/local/bin/makeblastdb2.8.1
+sudo ln -s /home/galaxy/Tools/ncbi-blast-2.8.1+/bin/blastn /usr/local/bin/blastn
+```
+**BLAST 2.9.0+ (instructions if you want this version)**<br />
+```
+cd /home/galaxy/Tools
+wget https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/ncbi-blast-2.9.0+-x64-linux.tar.gz
+tar xzvf ncbi-blast-2.9.0+-x64-linux.tar.gz
+rm ncbi-blast-2.9.0+-x64-linux.tar.gz
+chmod 777 ncbi-blast-2.9.0+/bin/*
+```
+Add the blast programs to /usr/local/bin for convenience
+```
+sudo ln -s /home/galaxy/Tools/ncbi-blast-2.9.0+/bin/makeblastdb /usr/local/bin/makeblastdb
+sudo ln -s /home/galaxy/Tools/ncbi-blast-2.9.0+/bin/blastn /usr/local/bin/blastn
+```
+### Installing
+Installing the tool for use in Galaxy
+```
+cd /home/galaxy/Tools
+```
+```
+git clone https://github.com/naturalis/galaxy-tool-BLAST
+```
+```
+chmod 777 galaxy-tool-BLAST/blastn_wrapper.py
 ```
 Add the following line to /home/galaxy/galaxy/config/tool_conf.xml
 ```
-<tool file="identify/blastn.xml" />
+<tool file="/home/galaxy/Tools/galaxy-tool-BLAST/blastn.xml" />
 ```
-
-
