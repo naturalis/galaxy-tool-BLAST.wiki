@@ -5,6 +5,7 @@ Downloading the full genbank database for BLAST
 ncbi-blast-2.8.1+/bin/update_blastdb.pl nt --passive
 #version 5
 ncbi-blast-2.8.1+/bin/update_blastdb.pl nt_v5 --blastdb_version 5 --passive
+#unpack
 for i in *.gz; do tar -xzvf $i; rm $i; done
 ```
 ### Sub-selections<br />
