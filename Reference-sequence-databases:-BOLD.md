@@ -3,6 +3,7 @@ First, data for **Arthropoda** needs to be downloaded **_manually_** (i.e. using
 <br />
 ![](https://github.com/naturalis/galaxy-tool-BLAST/blob/master/utilities/bold/arthropoda_download_ok.jpg)  <br />
 <br />
+<br />
 Create a conda environment (if not created before)
 ```
 conda env create -f utilities/snakemake37_environment.yml
