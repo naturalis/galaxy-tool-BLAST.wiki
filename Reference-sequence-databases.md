@@ -1,7 +1,6 @@
 ### Genbank
 Genbank is big and always growing (https://www.ncbi.nlm.nih.gov/genbank/statistics/). Because of the amount of sequences it takes long to blast against this reference. Most of the times not all the sequences are needed with identifying amplicon data. With the following commands you can make sub-selections of genbank.  
-_**Caution**_  <br />
-Please note that sub-selections are based on sequence headers. Sequences that are part of mitochondrial or chloroplast genomes will therefore not be present in these sub-selections.
+
 **Download nt database**
 ```
 wget ftp://ftp.ncbi.nlm.nih.gov/blast/db/FASTA/nt.gz
