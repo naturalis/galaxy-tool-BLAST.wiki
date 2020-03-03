@@ -1,5 +1,5 @@
 ### Pre-formatted blast database<br />
-Downloading the full genbank database for BLAST
+Downloading the pre-formatted genbank nt BLAST database.
 ```
 #version 4
 ncbi-blast-2.8.1+/bin/update_blastdb.pl nt --passive
@@ -8,6 +8,7 @@ ncbi-blast-2.8.1+/bin/update_blastdb.pl nt_v5 --blastdb_version 5 --passive
 #unpack
 for i in *.gz; do tar -xzvf $i; rm $i; done
 ```
+To add the taxonomy to the blast results the scripts need a [reference](https://github.com/naturalis/galaxy-tool-BLAST/wiki/Reference-taxonomy).<br />
 ### Sub-selections<br />
 Genbank is big and always growing (https://www.ncbi.nlm.nih.gov/genbank/statistics/). Because of the amount of sequences it takes long to blast against this reference. Most of the time not all the sequences are needed when identifying amplicon data. With the snakefile (utilities/genbank/Snakefile) you can create the sub-selections.  
 _**Caution**_  <br />
