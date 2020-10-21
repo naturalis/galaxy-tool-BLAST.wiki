@@ -1,7 +1,7 @@
 ### Create a BOLD blast database with taxonomy<br />
 First, data for **Arthropoda** needs to be downloaded **_manually_** (i.e. using a webbrowser) due to issues with the API. [Download](http://www.boldsystems.org/index.php/Public_SearchTerms?query=Arthropoda[tax]) the public datasets **sequences.fasta** and **specimens.tsv**. Note: the approximate size of these files (February 2020) is 3.4 Gb and 2.5 Gb, respectively and download speeds are limited using the web interface. Make sure the files are _named as indicated_ and located in the **input** folder (<path_to_galaxy-tool-BLAST>/utilities/bold/input/) specified in config.yml.  <br />
 <br />
-<img src="Images/arthropoda_download_ok.jpg">
+<img src="/Images/arthropoda_download_ok.jpg">
 <br />
 <br />
 Create a conda environment (if not created before)
