@@ -8,7 +8,7 @@ gunzip 853011150A25C68BC48CEBB4D6E389834AB0CA5D27099853274ADFB347D842AB.gz
 ```
 **Change header**<br />
 ```
-sed 's/>/>UNITE|/g' sh_general_release_dynamic_s_10.10.20.fasta > UNITE.fa
+sed 's/>/>UNITE|/g' 853011150A25C68BC48CEBB4D6E389834AB0CA5D27099853274ADFB347D842AB > UNITE.fa
 sed -i 's/ë/e/g' UNITE.fa
 ```
 **Make blast database**<br />
