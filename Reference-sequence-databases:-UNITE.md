@@ -10,8 +10,10 @@ gunzip 853011150A25C68BC48CEBB4D6E389834AB0CA5D27099853274ADFB347D842AB.gz
 ```
 sed 's/>/>UNITE|/g' 853011150A25C68BC48CEBB4D6E389834AB0CA5D27099853274ADFB347D842AB > UNITE.fa
 sed -i 's/ë/e/g' UNITE.fa
+sed -i 's/×/x/g' UNITE.fa
 ```
 **Make blast database**<br />
 ```
 makeblastdb -in UNITE.fa -dbtype nucl
 ```
+The latter is currently run as `makeblastdb2.8.1 -in UNITE.fa -dbtype nucl` because of issues with v.2.9
