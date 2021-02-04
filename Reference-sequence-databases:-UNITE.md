@@ -1,9 +1,10 @@
 ### Create UNITE blast database<br />
 **Download UNITE fasta file**<br />
 The download link can be changed check this https://unite.ut.ee/repository.php for the latest UNITE+INSDC database.
+Make sure to select the "all eukaryotes" repository (example below dd. 2021-02-04 is dated 2020-02-04)
 ```
-wget https://files.plutof.ut.ee/doi/A1/C9/A1C964DFB03C2A1B37FA16784BA739C88F0941AC68560CEA54DD707F1CF00AC4.zip
-unzip A1C964DFB03C2A1B37FA16784BA739C88F0941AC68560CEA54DD707F1CF00AC4.zip
+wget https://files.plutof.ut.ee/public/orig/85/30/853011150A25C68BC48CEBB4D6E389834AB0CA5D27099853274ADFB347D842AB.gz
+gunzip 853011150A25C68BC48CEBB4D6E389834AB0CA5D27099853274ADFB347D842AB.gz 
 ```
 **Change header**<br />
 ```
