@@ -1,19 +1,23 @@
 ### Create UNITE blast database<br />
 **Download UNITE fasta file**<br />
-The download link can be changed check this https://unite.ut.ee/repository.php for the latest UNITE+INSDC database.
-Make sure to select the "all eukaryotes" repository (example below dd. 2021-02-04 is dated 2020-02-04)
+The download link can be changed check this https://unite.ut.ee/repository.php for the latest UNITE+INSDC database.\
+Select the "all eukaryotes" repository (example below dd. 2021-02-12 is version 8.2). Make sure the filename\
+corresponds to the link; occassionaly presumed .gz files turned out to be .tar.gz
 ```
-wget https://files.plutof.ut.ee/public/orig/85/30/853011150A25C68BC48CEBB4D6E389834AB0CA5D27099853274ADFB347D842AB.gz
-gunzip 853011150A25C68BC48CEBB4D6E389834AB0CA5D27099853274ADFB347D842AB.gz 
+wget https://files.plutof.ut.ee/public/orig/BF/49/BF49FBF4B47314A1CC5238B280FC58BFB8CEBD44A8D45F4A2BF5B8A466715693.gz
+
+gunzip BF49FBF4B47314A1CC5238B280FC58BFB8CEBD44A8D45F4A2BF5B8A466715693.gz
+
+mv BF49FBF4B47314A1CC5238B280FC58BFB8CEBD44A8D45F4A2BF5B8A466715693 input.fa
 ```
 **Change header**<br />
 ```
-sed 's/>/>UNITE|/g' 853011150A25C68BC48CEBB4D6E389834AB0CA5D27099853274ADFB347D842AB > UNITE.fa
-sed -i 's/ë/e/g' UNITE.fa
-sed -i 's/×/x/g' UNITE.fa
+sed 's/>/>UNITE|/g' input.fa | sed -i 's/ë/e/g' | sed -i 's/×/x/g' > UNITE.fa
+
 ```
 **Make blast database**<br />
 ```
-makeblastdb -in UNITE.fa -dbtype nucl
+makeblastdb2.8.1 -in UNITE.fa -dbtype nucl
 ```
-The latter is currently run as `makeblastdb2.8.1 -in UNITE.fa -dbtype nucl` because of issues with v.2.9
+Normally the above command would be run as **_makeblastdb -in UNITE.fa -dbtype nucl_** but because of\
+issues with v.2.9 we fell back on the previous version.
