@@ -1,18 +1,18 @@
 ### Create UNITE blast database<br />
 **Download UNITE fasta file**<br />
 The download link can be changed check this https://unite.ut.ee/repository.php for the latest UNITE+INSDC database.\
-Select the "all eukaryotes" repository (example below dd. 2021-02-12 is version 8.2). Make sure the filename\
+Select the "all eukaryotes" repository (example below dd. 2021-05-10 is version 8.3). Make sure the filename\
 corresponds to the link; occassionaly presumed .gz files turned out to be .tar.gz
 ```
-wget https://files.plutof.ut.ee/public/orig/BF/49/BF49FBF4B47314A1CC5238B280FC58BFB8CEBD44A8D45F4A2BF5B8A466715693.gz
+wget https://files.plutof.ut.ee/public/orig/28/88/28881015F8784D2A68C3F8C6CB851EAAE3803A8BFDA735C6390CE05DB4E34851.gz
 
-gunzip BF49FBF4B47314A1CC5238B280FC58BFB8CEBD44A8D45F4A2BF5B8A466715693.gz
+gunzip 28881015F8784D2A68C3F8C6CB851EAAE3803A8BFDA735C6390CE05DB4E34851.gz 
 
-mv BF49FBF4B47314A1CC5238B280FC58BFB8CEBD44A8D45F4A2BF5B8A466715693 input.fa
+mv 28881015F8784D2A68C3F8C6CB851EAAE3803A8BFDA735C6390CE05DB4E34851 input.fa
 ```
 **Change header**<br />
 ```
-sed 's/>/>UNITE|/g' input.fa | sed -i 's/ë/e/g' | sed -i 's/×/x/g' > UNITE.fa
+sed 's/>/>UNITE|/g' input.fa | sed 's/ë/e/g' | sed 's/×/x/g' > UNITE.fa
 
 ```
 **Make blast database**<br />
