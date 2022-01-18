@@ -10,10 +10,11 @@ gunzip 28881015F8784D2A68C3F8C6CB851EAAE3803A8BFDA735C6390CE05DB4E34851.gz
 
 mv 28881015F8784D2A68C3F8C6CB851EAAE3803A8BFDA735C6390CE05DB4E34851 input.fa
 ```
-**Change header**<br />
+**Change header and remove old input file**<br />
 ```
 sed 's/>/>UNITE|/g' input.fa | sed 's/ë/e/g' | sed 's/×/x/g' > UNITE.fa
 
+rm input.fa
 ```
 **Make blast database**<br />
 ```
