@@ -8,6 +8,7 @@
     * [16SMicrobial](https://github.com/naturalis/galaxy-tool-BLAST/wiki/Reference-sequence-databases:-16SMicrobial)
     * [Private BOLD](https://github.com/naturalis/galaxy-tool-BLAST/wiki/Reference-sequence-databases:-Private-BOLD)
     * [Custom](https://github.com/naturalis/galaxy-tool-BLAST/wiki/Reference-sequence-databases:-custom)
+    * [Waterscan](https://github.com/naturalis/waterscan_reference_filtered)
   * [Walkthrough manual](https://github.com/naturalis/galaxy-tool-BLAST/wiki/walkthrough-manual)
 
 
